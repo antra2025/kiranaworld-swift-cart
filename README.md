@@ -1,73 +1,143 @@
-# Welcome to your Lovable project
+<h1 align="center">🛒 KiranaWorld – Swift Cart</h1>
 
-## Project info
+<p align="center">
+  <b>Modern Grocery E-Commerce Web App built with Vite + React + TypeScript + Tailwind CSS</b>
+</p>
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+<p align="center">
+  <img src="https://img.shields.io/badge/Vite-5.x-purple?style=for-the-badge&logo=vite" />
+  <img src="https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/TypeScript-Enabled-blue?style=for-the-badge&logo=typescript" />
+  <img src="https://img.shields.io/badge/TailwindCSS-3.x-38B2AC?style=for-the-badge&logo=tailwind-css" />
+</p>
 
-## How can I edit this code?
+## 📌 Project Overview
 
-There are several ways of editing your application.
+**KiranaWorld – Swift Cart** is a modern grocery shopping web application designed to deliver a smooth and responsive shopping experience.
 
-**Use Lovable**
+It features:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+- 🛍️ Product Listings
+- 🧺 Add to Cart functionality
+- 🌗 Theme Support (Light/Dark)
+- 📱 Fully Responsive UI
+- ⚡ Fast performance with Vite
+- 🎨 Clean UI using ShadCN + Tailwind CSS
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## 🛠️ Tech Stack
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+| Technology | Usage |
+|------------|--------|
+| ⚡ Vite | Lightning-fast development |
+| ⚛️ React | UI Development |
+| 🔷 TypeScript | Type Safety |
+| 🎨 Tailwind CSS | Styling |
+| 🧩 ShadCN UI | Pre-built UI components |
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## 📂 Folder Structure
+kiranaworld-swift-cart-main/
+│
+├── public/ # Static assets
+├── src/
+│ ├── assets/ # Images & logos
+│ ├── components/ # Reusable components
+│ ├── contexts/ # Cart & Theme context
+│ ├── data/ # Product data
+│ ├── pages/ # Application pages
+│ └── main.tsx # Entry point
+│
+├── index.html
+├── package.json
+├── tailwind.config.ts
+└── vite.config.ts
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+---
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## ⚙️ Installation & Setup
 
-# Step 3: Install the necessary dependencies.
-npm i
+### 1️⃣ Clone the Repository
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+git clone https://github.com/antra2025/kiranaworld-swift-cart.git
+2️⃣ Navigate to Project Folder
+cd kiranaworld-swift-cart
+
+3️⃣ Install Dependencies
+npm install
+
+4️⃣ Start Development Server
 npm run dev
-```
 
-**Edit a file directly in GitHub**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Open in browser:
 
-**Use GitHub Codespaces**
+http://localhost:8080
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+🏗️ Production Build
 
-## What technologies are used for this project?
+To create a production-ready build:
 
-This project is built with:
+npm run build
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
 
-## How can I deploy this project?
+To preview production build:
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+npm run preview
 
-## Can I connect a custom domain to my Lovable project?
+🎯 Features
 
-Yes, you can!
+✔ Modern UI
+✔ Reusable component structure
+✔ Scalable architecture
+✔ Clean TypeScript code
+✔ Fast HMR (Hot Module Reload)
+✔ Responsive design
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+🔒 Security & Maintenance
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+To fix vulnerabilities:
+
+npm audit fix
+
+
+To update browserslist database:
+
+npx update-browserslist-db@latest
+
+📸 Screenshots
+
+<img width="1918" height="956" alt="image" src="https://github.com/user-attachments/assets/a2a14baf-7ef2-4fa1-a991-a36fafcd365e" />
+<img width="1896" height="931" alt="image" src="https://github.com/user-attachments/assets/e3d20f88-31c3-4d26-bcdf-8a3e2ebc0be3" />
+<img width="1910" height="930" alt="image" src="https://github.com/user-attachments/assets/3d2315b5-b090-48c6-84e4-6afc05698bb4" />
+<img width="1919" height="963" alt="image" src="https://github.com/user-attachments/assets/d04fbcc4-ef06-4af9-b296-e297d01891f8" />
+<img width="1918" height="948" alt="image" src="https://github.com/user-attachments/assets/67e7b99a-0ee2-4947-b76c-ac7b8abe7e02" />
+<img width="1912" height="930" alt="image" src="https://github.com/user-attachments/assets/7dd4c3d5-9753-400b-828c-75c8b145d179" />
+
+
+
+
+
+
+🤝 Contributing
+
+Pull requests are welcome.
+For major changes, please open an issue first.
+
+👩‍💻 Author
+
+Antra Mishra
+GitHub: https://github.com/antra2025
+
+⭐ Show Your Support
+
+If you like this project:
+
+🌟 Star the repository
+🍴 Fork it
+📢 Share it
+
+<p align="center"> Made with ❤️ using React & Vite </p> ```
